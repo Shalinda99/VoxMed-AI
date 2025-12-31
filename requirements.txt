@@ -1,0 +1,7 @@
+pipecat-ai[daily]>=0.0.40
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+websockets>=12.0
+neo4j>=5.14.0
+groq>=0.4.0
+daily-python>=0.10.0

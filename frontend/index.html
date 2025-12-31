@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxMed AI - Voice Medical Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>🎙️ VoxMed AI</h1>
+                <p class="subtitle">Real-Time Voice-Interactive Medical Assistant</p>
+            </div>
+            <button id="connectBtn" class="btn btn-primary">Connect</button>
+        </header>
+
+        <main>
+            <!-- Connection Status -->
+            <div class="status-bar">
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Disconnected</span>
+                </div>
+                <div class="tts-control">
+                    <button id="ttsToggle" class="btn btn-secondary" title="Toggle voice output">
+                        🔊 Voice ON
+                    </button>
+                </div>
+            </div>
+
+            <!-- Audio Controls -->
+            <div class="audio-controls">
+                <button id="micBtn" class="btn btn-mic" disabled>
+                    <span class="mic-icon">🎤</span>
+                    <span>Start Speaking</span>
+                </button>
+                <div class="volume-indicator">
+                    <div class="volume-bar" id="volumeBar"></div>
+                </div>
+            </div>
+
+            <!-- Transcript Display -->
+            <div class="transcript-section">
+                <h2>📝 Live Transcript</h2>
+                <div class="transcript-box" id="transcriptBox">
+                    <p class="placeholder">Your speech will appear here...</p>
+                </div>
+            </div>
+
+            <!-- AI Response Display -->
+            <div class="response-section">
+                <h2>🤖 AI Response</h2>
+                <div class="response-box" id="responseBox">
+                    <p class="placeholder">AI responses will appear here...</p>
+                </div>
+            </div>
+
+            <!-- Text Input -->
+            <div class="text-input-section">
+                <h2>💬 Or Type Your Question</h2>
+                <div class="input-group">
+                    <input type="text" id="textInput" placeholder="Type your medical question here..." disabled />
+                    <button id="sendBtn" class="btn btn-primary" disabled>Send</button>
+                </div>
+            </div>
+
+            <!-- Conversation History -->
+            <div class="history-section">
+                <div class="section-header">
+                    <h2>📚 Conversation History</h2>
+                    <button id="clearBtn" class="btn btn-danger btn-sm">Clear Conversation</button>
+                </div>
+                <div class="history-box" id="historyBox">
+                    <p class="placeholder">Conversation history will appear here...</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Pipecat + Neo4j + GROQ</p>
+        </footer>
+    </div>
+
+    <!-- Audio element for playback -->
+    <audio id="audioPlayer" style="display: none;"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
