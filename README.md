@@ -170,9 +170,9 @@ curl -X POST http://localhost:7860/query-kb \
 
 ```env
 GROQ_API_KEY=your_groq_api_key
-NEO4J_URI=bolt://172.15.100.71:7687
+NEO4J_URI=bolt:uri
 NEO4J_USERNAME=neo4j
-NEO4J_PASSWORD=1234567890
+NEO4J_PASSWORD=pw
 NEO4J_DATABASE=neo4j
 DAILY_API_KEY=your_daily_key  # Optional
 CARTESIA_API_KEY=your_cartesia_key  # Optional
